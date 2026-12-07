@@ -17,6 +17,7 @@ Welcome to my Python Programming repository. This repo serves as a structured co
 -> Exception Handling
 -> Oops
 -> Modules
+-> Projects
 
 # Purpose:
 This repository is built for personal reference, interview preparation, and helping fellow developers understand how to write clean, modular, and reusable Python code.
