@@ -38,8 +38,8 @@ Welcome to my Python Programming repository. This repo serves as a structured co
 
 # Purpose:
 -> This repository is built for personal reference.
-<br
+<br>
 -> Interview preparation.
-<br
+<br>
 -> Helping fellow developers understand how to write clean, modular, and reusable Python code.
 
